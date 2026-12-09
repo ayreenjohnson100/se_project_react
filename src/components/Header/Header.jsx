@@ -1,6 +1,6 @@
 import "./Header.css";
 
-function Header() {
+function Header({ handleAddClick }) {
   const currentDate = new Date().toLocaleString("default", {
     month: "long",
     day: "numeric",
@@ -12,7 +12,11 @@ function Header() {
       <p className="header__date-and-location">
         {currentDate}, Phoenix
       </p>
-      <button type="button" className="header__add-clothes-btn">
+      <button
+        type="button"
+        className="header__add-clothes-btn"
+        onClick={handleAddClick}
+      >
         + Add clothes
       </button>
       <div className="header__user-container">

@@ -1,7 +1,7 @@
 import WeatherCard from "../WeatherCard/WeatherCard.jsx";
 import ItemCard from "../ItemCard/ItemCard.jsx";
 
-function Main({ weatherData, clothingItems }) {
+function Main({ weatherData, clothingItems, onCardClick })   {
   return (
     <main>
       <WeatherCard weatherData={weatherData} />
@@ -13,7 +13,7 @@ function Main({ weatherData, clothingItems }) {
           {clothingItems
             .filter((item) => item.weather === weatherData.type)
             .map((item) => (
-              <ItemCard key={item._id} item={item} />
+                            <ItemCard key={item._id} item={item} onCardClick={onCardClick} />
             ))}
         </ul>
       </section>
