@@ -2,6 +2,7 @@ import { useState } from "react";
 import "./App.css";
 import Header from "../Header/Header.jsx";
 import Main from "../Main/Main.jsx";
+import Footer from "../Footer/Footer.jsx";
 import { defaultClothingItems } from "../../utils/clothingItems.js";
 
 function App() {
@@ -13,6 +14,7 @@ function App() {
       <div className="page__content">
         <Header />
         <Main weatherData={weatherData} clothingItems={clothingItems} />
+        <Footer />
       </div>
     </div>
   );
