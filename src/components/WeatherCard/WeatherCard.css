@@ -1,0 +1,30 @@
+.weather-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 80px;
+  padding: 0 20px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.weather-card_time_day {
+  background: linear-gradient(90deg, #00a3ff 0%, #0094e8 60%, #67c4ff 100%);
+}
+
+.weather-card_time_night {
+  background: linear-gradient(90deg, #1c3f7a 0%, #24518f 60%, #3a6fb3 100%);
+}
+
+.weather-card__temp {
+  margin: 0;
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 1;
+  color: #fff;
+}
+
+.weather-card__image {
+  height: 80px;
+}

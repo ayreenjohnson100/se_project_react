@@ -1,0 +1,19 @@
+/* Cabinet Grotesk (free from fontshare.com). If the .woff2 files are in
+   vendor/fonts they load; otherwise the browser uses the fallback fonts. */
+@font-face {
+  font-family: "Cabinet Grotesk";
+  src: local("Cabinet Grotesk Medium"), local("CabinetGrotesk-Medium"),
+    url("./fonts/CabinetGrotesk-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cabinet Grotesk";
+  src: local("Cabinet Grotesk Bold"), local("CabinetGrotesk-Bold"),
+    url("./fonts/CabinetGrotesk-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

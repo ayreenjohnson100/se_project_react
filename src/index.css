@@ -1,1 +1,11 @@
+@import "./vendor/normalize.css";
+@import "./vendor/fonts.css";
 
+body {
+  margin: 0;
+  font-family: "Cabinet Grotesk", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 500;
+  color: #000;
+  background-color: #f3f3f3;
+  -webkit-font-smoothing: antialiased;
+}
