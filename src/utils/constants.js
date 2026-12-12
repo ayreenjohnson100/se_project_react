@@ -5,7 +5,7 @@ export const coordinates = {
 };
 
 // Paste your OpenWeather API key between the quotes
-export const APIkey = "a51c8ffafd8dfcf3397b5efdbf3ef387";
+export const apiKey = "a51c8ffafd8dfcf3397b5efdbf3ef387";
 
 export const weatherConditions = {
   clear: "clear",
